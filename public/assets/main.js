@@ -29,6 +29,13 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 // ---- Contact form -> opens the visitor's mail client ----
 // (Static hosting: no backend needed. See README for a Pages Function option.)
 const form = document.getElementById("contact-form");
+
+// Buttons with data-topic preselect the "Interested in" dropdown
+document.querySelectorAll("[data-topic]").forEach((el) =>
+  el.addEventListener("click", () => {
+    if (form) form.elements.topic.value = el.dataset.topic;
+  })
+);
 form?.addEventListener("submit", (e) => {
   e.preventDefault();
   const d = new FormData(form);

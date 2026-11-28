@@ -146,6 +146,18 @@ p { margin: 0 0 1em; }
 .feature h4 { font-size: 1.1rem; }
 .feature p { color: var(--muted); }
 
+/* Services */
+.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 3rem 0 2.5rem; }
+.service {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.75rem; transition: border-color .2s;
+}
+.service:hover { border-color: rgba(34, 211, 238, .5); }
+.service .step { display: block; font: 600 .85rem/1 ui-monospace, Consolas, monospace; color: var(--accent); margin-bottom: 1rem; letter-spacing: .1em; }
+.service h3 { font-size: 1.2rem; }
+.service p { color: var(--muted); }
+.service .ticks { margin: 0; }
+
 /* Specs */
 .table-wrap { overflow-x: auto; margin-top: 2.5rem; border: 1px solid var(--line); border-radius: var(--radius); }
 .specs { width: 100%; border-collapse: collapse; min-width: 520px; }
@@ -207,6 +219,7 @@ p { margin: 0 0 1em; }
 /* Responsive */
 @media (max-width: 960px) {
   .cards, .features { grid-template-columns: 1fr 1fr; }
+  .services { grid-template-columns: 1fr; }
   .split { grid-template-columns: 1fr; gap: 2.5rem; }
 }
 @media (max-width: 720px) {

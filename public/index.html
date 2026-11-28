@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RF-SURF — Software Defined Radio Hardware</title>
-  <meta name="description" content="RF-SURF designs open, affordable software defined radio hardware for engineers, researchers, educators and makers.">
+  <meta name="description" content="RF-SURF builds wideband software defined radio receivers and provides custom radio electronics design and production support.">
   <meta property="og:title" content="RF-SURF — Software Defined Radio Hardware">
-  <meta property="og:description" content="Open, affordable SDR transceivers from 70 MHz to 6 GHz.">
+  <meta property="og:description" content="Wideband SDR receivers from 70 MHz to 6 GHz, plus custom radio design and production support.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0a0f1a">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -28,6 +28,7 @@
       <nav class="nav-links">
         <a href="#products">Products</a>
         <a href="#specs">Specs</a>
+        <a href="#services">Services</a>
         <a href="#software">Software</a>
         <a href="#about">About</a>
         <a href="#contact" class="btn btn-small">Contact</a>
@@ -43,14 +44,14 @@
       <div class="container hero-content">
         <p class="eyebrow">Software Defined Radio Hardware</p>
         <h1>Ride the whole<br><span class="grad">spectrum.</span></h1>
-        <p class="lead">RF-SURF builds compact, open SDR transceivers for engineers, researchers, classrooms and makers. Full-duplex, wideband, and ready for the tools you already use.</p>
+        <p class="lead">RF-SURF builds wideband SDR receivers for spectrum monitoring, research and signal analysis — and designs custom radio electronics for companies that need their own.</p>
         <div class="hero-cta">
           <a href="#products" class="btn">Explore hardware</a>
-          <a href="#contact" class="btn btn-ghost">Talk to engineering</a>
+          <a href="#services" class="btn btn-ghost">Custom design services</a>
         </div>
         <ul class="hero-stats">
           <li><strong>70 MHz – 6 GHz</strong><span>tuning range</span></li>
-          <li><strong>up to 56 MHz</strong><span>instantaneous BW</span></li>
+          <li><strong>2 RX channels</strong><span>up to 56 MHz BW</span></li>
           <li><strong>USB 3 · 10 GbE</strong><span>host interfaces</span></li>
         </ul>
       </div>
@@ -61,17 +62,17 @@
       <div class="container">
         <p class="eyebrow">Hardware</p>
         <h2>Pick your link</h2>
-        <p class="section-lead">The same radio, two ways to connect it: fast USB for your desk, or 10 Gigabit Ethernet for the rack and the field. One software stack for both.</p>
+        <p class="section-lead">The same wideband receiver, two ways to connect it: fast USB for your desk, or 10 Gigabit Ethernet for the rack and the field. One software stack for both. Current models are receive-only.</p>
 
         <div class="cards">
           <article class="card reveal">
             <div class="card-badge">USB 3</div>
             <div class="card-art art-wave" aria-hidden="true"></div>
             <h3>RF-SURF Wave</h3>
-            <p>Compact 2×2 MIMO transceiver with a fast USB 3 link. Plug it into a laptop and stream full-bandwidth IQ for development, research and teaching.</p>
+            <p>Compact two-channel wideband receiver with a fast USB 3 link. Plug it into a laptop and stream full-bandwidth IQ for development, research and teaching.</p>
             <ul class="ticks">
-              <li>70 MHz – 6 GHz, 2 RX / 2 TX</li>
-              <li>56 MHz bandwidth, full duplex</li>
+              <li>70 MHz – 6 GHz, 2 RX channels</li>
+              <li>Up to 56 MHz instantaneous bandwidth</li>
               <li>USB-C 3.2 (5 Gbit/s)</li>
               <li>Powered by USB or 9–60 V DC</li>
             </ul>
@@ -84,10 +85,10 @@
             <div class="card-badge">10 GbE</div>
             <div class="card-art art-tide" aria-hidden="true"></div>
             <h3>RF-SURF Tide</h3>
-            <p>Network-attached SDR with 10 Gigabit Ethernet. Mount it at the antenna, stream to a server over fibre or copper, and run multiple units in sync.</p>
+            <p>Network-attached receiver with 10 Gigabit Ethernet. Mount it at the antenna, stream to a server over fibre or copper, and run multiple units in sync.</p>
             <ul class="ticks">
-              <li>70 MHz – 6 GHz, 2 RX / 2 TX</li>
-              <li>56 MHz bandwidth, full duplex</li>
+              <li>70 MHz – 6 GHz, 2 RX channels</li>
+              <li>Up to 56 MHz instantaneous bandwidth</li>
               <li>10 GbE SFP+, 10 MHz / PPS sync</li>
               <li>Powered by PoE or 9–60 V DC</li>
             </ul>
@@ -151,6 +152,48 @@
       </div>
     </section>
 
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Need your own radio? We'll build it.</h2>
+        <p class="section-lead">The team behind our receivers also designs custom radio and electronics hardware for clients, and supports it all the way into production.</p>
+        <div class="services">
+          <article class="service reveal">
+            <span class="step">01</span>
+            <h3>Custom radio &amp; electronics design</h3>
+            <p>From requirements to a working board, built around your frequency bands, interfaces and enclosure.</p>
+            <ul class="ticks">
+              <li>RF front ends, filters and matching</li>
+              <li>Schematics and multilayer PCB layout</li>
+              <li>FPGA, firmware and drivers</li>
+            </ul>
+          </article>
+          <article class="service reveal">
+            <span class="step">02</span>
+            <h3>Prototyping &amp; validation</h3>
+            <p>We bring up the hardware and measure it properly, so problems are found on the bench, not in the field.</p>
+            <ul class="ticks">
+              <li>Board bring-up and debugging</li>
+              <li>RF characterisation and calibration</li>
+              <li>Design reviews of existing hardware</li>
+            </ul>
+          </article>
+          <article class="service reveal">
+            <span class="step">03</span>
+            <h3>Production support</h3>
+            <p>Getting from a prototype to repeatable units: manufacturing files, testing and help when issues come up.</p>
+            <ul class="ticks">
+              <li>Design for manufacturing (DFM)</li>
+              <li>Production test and calibration setups</li>
+              <li>Handover to your contract manufacturer</li>
+            </ul>
+          </article>
+        </div>
+        <a href="#contact" class="btn" data-topic="Custom radio / electronics design">Discuss your project</a>
+      </div>
+    </section>
+
     <!-- SPECS -->
     <section id="specs" class="section">
       <div class="container">
@@ -165,9 +208,8 @@
               <tr><td>Host interface</td><td>USB-C 3.2 (5 Gbit/s)</td><td class="hl">10 GbE SFP+</td></tr>
               <tr><td>Frequency range</td><td>70 MHz – 6 GHz</td><td class="hl">70 MHz – 6 GHz</td></tr>
               <tr><td>Instantaneous bandwidth</td><td>56 MHz</td><td class="hl">56 MHz</td></tr>
-              <tr><td>Channels</td><td>2 RX / 2 TX</td><td class="hl">2 RX / 2 TX</td></tr>
-              <tr><td>ADC / DAC resolution</td><td>12-bit</td><td class="hl">12-bit</td></tr>
-              <tr><td>Max TX power</td><td>+7 dBm</td><td class="hl">+7 dBm</td></tr>
+              <tr><td>Channels</td><td>2 RX (receive-only)</td><td class="hl">2 RX (receive-only)</td></tr>
+              <tr><td>ADC resolution</td><td>12-bit</td><td class="hl">12-bit</td></tr>
               <tr><td>Processing</td><td>FPGA + dual-core ARM</td><td class="hl">FPGA + dual-core ARM</td></tr>
               <tr><td>Clocking</td><td>TCXO ±0.5 ppm, ext. 10 MHz ref</td><td class="hl">TCXO ±0.5 ppm, 10 MHz / PPS in</td></tr>
               <tr><td>Power</td><td>USB or 9–60 V DC</td><td class="hl">PoE or 9–60 V DC</td></tr>
@@ -209,7 +251,7 @@ samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
         <div>
           <p class="eyebrow">About us</p>
           <h2>Small team. Big bandwidth.</h2>
-          <p>RF-SURF is an independent hardware company focused on one thing: making capable software defined radios accessible. We design, validate and support every board in-house.</p>
+          <p>RF-SURF is an independent hardware company. We build our own SDR receivers and act as an engineering partner for companies that need custom radio electronics. Every board is designed, validated and supported in-house.</p>
           <p>Our hardware is used in university labs, wireless startups, spectrum monitoring projects and by radio enthusiasts around the world.</p>
         </div>
         <ul class="about-grid">
@@ -225,7 +267,7 @@ samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
     <section id="contact" class="section section-cta">
       <div class="container narrow center">
         <h2>Let's talk radio.</h2>
-        <p class="section-lead">Quotes, education pricing, custom designs or OEM integration — send us a message and an engineer will get back to you.</p>
+        <p class="section-lead">Product quotes, custom radio design or production support — send us a message and an engineer will get back to you.</p>
         <form class="contact" id="contact-form">
           <div class="row">
             <label>Name<input name="name" required autocomplete="name"></label>
@@ -235,8 +277,9 @@ samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
             <select name="topic">
               <option selected>RF-SURF Wave (USB 3)</option>
               <option>RF-SURF Tide (10 GbE)</option>
+              <option>Custom radio / electronics design</option>
+              <option>Production support</option>
               <option>Education / bulk pricing</option>
-              <option>Custom / OEM design</option>
               <option>Something else</option>
             </select>
           </label>
@@ -259,6 +302,7 @@ samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
       <nav>
         <a href="#products">Products</a>
         <a href="#specs">Specs</a>
+        <a href="#services">Services</a>
         <a href="#software">Software</a>
         <a href="#contact">Contact</a>
       </nav>
