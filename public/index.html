@@ -51,7 +51,7 @@
         <ul class="hero-stats">
           <li><strong>70 MHz – 6 GHz</strong><span>tuning range</span></li>
           <li><strong>up to 56 MHz</strong><span>instantaneous BW</span></li>
-          <li><strong>2×2 MIMO</strong><span>full duplex</span></li>
+          <li><strong>USB 3 · 10 GbE</strong><span>host interfaces</span></li>
         </ul>
       </div>
     </section>
@@ -60,35 +60,19 @@
     <section id="products" class="section">
       <div class="container">
         <p class="eyebrow">Hardware</p>
-        <h2>Pick your board</h2>
-        <p class="section-lead">From the first lab exercise to field deployments — one software stack across the whole lineup.</p>
+        <h2>Pick your link</h2>
+        <p class="section-lead">The same radio, two ways to connect it: fast USB for your desk, or 10 Gigabit Ethernet for the rack and the field. One software stack for both.</p>
 
         <div class="cards">
           <article class="card reveal">
-            <div class="card-badge">Entry</div>
-            <div class="card-art art-ripple" aria-hidden="true"></div>
-            <h3>RF-SURF Ripple</h3>
-            <p>Pocket-sized 1×1 transceiver over USB. The fastest way to learn SDR, demo radio concepts in class, or prototype a link on your desk.</p>
-            <ul class="ticks">
-              <li>325 MHz – 3.8 GHz</li>
-              <li>20 MHz bandwidth, 12-bit</li>
-              <li>USB 2.0, bus-powered</li>
-            </ul>
-            <div class="card-foot">
-              <span class="price">from $199</span>
-              <a href="#contact" class="link">Request quote →</a>
-            </div>
-          </article>
-
-          <article class="card card-featured reveal">
-            <div class="card-badge">Most popular</div>
+            <div class="card-badge">USB 3</div>
             <div class="card-art art-wave" aria-hidden="true"></div>
             <h3>RF-SURF Wave</h3>
-            <p>Our flagship 2×2 MIMO transceiver with an onboard FPGA + ARM SoC. Run standalone or stream to a host — ideal for research and protocol development.</p>
+            <p>Compact 2×2 MIMO transceiver with a fast USB 3 link. Plug it into a laptop and stream full-bandwidth IQ for development, research and teaching.</p>
             <ul class="ticks">
-              <li>70 MHz – 6 GHz</li>
-              <li>56 MHz bandwidth, 2×2 MIMO</li>
-              <li>USB-C, Gigabit Ethernet</li>
+              <li>70 MHz – 6 GHz, 2 RX / 2 TX</li>
+              <li>56 MHz bandwidth, full duplex</li>
+              <li>USB-C 3.2, bus or DC powered</li>
             </ul>
             <div class="card-foot">
               <span class="price">from $449</span>
@@ -96,15 +80,15 @@
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-badge">Pro</div>
+          <article class="card card-featured reveal">
+            <div class="card-badge">10 GbE</div>
             <div class="card-art art-tide" aria-hidden="true"></div>
             <h3>RF-SURF Tide</h3>
-            <p>Rugged enclosure, GPS-disciplined clock and phase-coherent channels for direction finding, test benches and long-running deployments.</p>
+            <p>Network-attached SDR with 10 Gigabit Ethernet. Mount it at the antenna, stream to a server over fibre or copper, and run multiple units in sync.</p>
             <ul class="ticks">
-              <li>70 MHz – 6 GHz, 4 RX / 4 TX</li>
-              <li>GPSDO, 10 MHz / PPS I/O</li>
-              <li>10 GbE SFP+, PoE option</li>
+              <li>70 MHz – 6 GHz, 2 RX / 2 TX</li>
+              <li>56 MHz bandwidth, full duplex</li>
+              <li>10 GbE SFP+, 10 MHz / PPS sync</li>
             </ul>
             <div class="card-foot">
               <span class="price">contact sales</span>
@@ -175,18 +159,19 @@
         <div class="table-wrap reveal">
           <table class="specs">
             <thead>
-              <tr><th></th><th>Ripple</th><th class="hl">Wave</th><th>Tide</th></tr>
+              <tr><th></th><th>Wave</th><th class="hl">Tide</th></tr>
             </thead>
             <tbody>
-              <tr><td>Frequency range</td><td>325 MHz – 3.8 GHz</td><td class="hl">70 MHz – 6 GHz</td><td>70 MHz – 6 GHz</td></tr>
-              <tr><td>Instantaneous bandwidth</td><td>20 MHz</td><td class="hl">56 MHz</td><td>56 MHz per pair</td></tr>
-              <tr><td>Channels</td><td>1 RX / 1 TX</td><td class="hl">2 RX / 2 TX</td><td>4 RX / 4 TX, phase-coherent</td></tr>
-              <tr><td>ADC / DAC resolution</td><td>12-bit</td><td class="hl">12-bit</td><td>12-bit</td></tr>
-              <tr><td>Max TX power</td><td>+5 dBm</td><td class="hl">+7 dBm</td><td>+10 dBm</td></tr>
-              <tr><td>Processing</td><td>Host-based</td><td class="hl">FPGA + dual-core ARM</td><td>FPGA + quad-core ARM</td></tr>
-              <tr><td>Host interface</td><td>USB 2.0</td><td class="hl">USB-C 3.0, 1 GbE</td><td>10 GbE SFP+, USB-C</td></tr>
-              <tr><td>Clocking</td><td>TCXO ±2 ppm</td><td class="hl">TCXO ±0.5 ppm, ext. ref</td><td>GPSDO, 10 MHz / PPS</td></tr>
-              <tr><td>Power</td><td>USB bus</td><td class="hl">USB-C PD / 5 V DC</td><td>12 V DC / PoE+</td></tr>
+              <tr><td>Host interface</td><td>USB-C 3.2 (5 Gbit/s)</td><td class="hl">10 GbE SFP+</td></tr>
+              <tr><td>Frequency range</td><td>70 MHz – 6 GHz</td><td class="hl">70 MHz – 6 GHz</td></tr>
+              <tr><td>Instantaneous bandwidth</td><td>56 MHz</td><td class="hl">56 MHz</td></tr>
+              <tr><td>Channels</td><td>2 RX / 2 TX</td><td class="hl">2 RX / 2 TX</td></tr>
+              <tr><td>ADC / DAC resolution</td><td>12-bit</td><td class="hl">12-bit</td></tr>
+              <tr><td>Max TX power</td><td>+7 dBm</td><td class="hl">+7 dBm</td></tr>
+              <tr><td>Processing</td><td>FPGA + dual-core ARM</td><td class="hl">FPGA + dual-core ARM</td></tr>
+              <tr><td>Clocking</td><td>TCXO ±0.5 ppm, ext. 10 MHz ref</td><td class="hl">TCXO ±0.5 ppm, 10 MHz / PPS in</td></tr>
+              <tr><td>Power</td><td>USB-C PD / 5 V DC</td><td class="hl">12 V DC</td></tr>
+              <tr><td>Best for</td><td>Desk, lab, laptop &amp; teaching</td><td class="hl">Remote sites, servers, multi-unit systems</td></tr>
             </tbody>
           </table>
         </div>
@@ -248,9 +233,8 @@ samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
           </div>
           <label>Interested in
             <select name="topic">
-              <option>RF-SURF Ripple</option>
-              <option selected>RF-SURF Wave</option>
-              <option>RF-SURF Tide</option>
+              <option selected>RF-SURF Wave (USB 3)</option>
+              <option>RF-SURF Tide (10 GbE)</option>
               <option>Education / bulk pricing</option>
               <option>Custom / OEM design</option>
               <option>Something else</option>
