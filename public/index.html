@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RF-SURF — Software Defined Radio Hardware</title>
+  <meta name="description" content="RF-SURF designs open, affordable software defined radio hardware for engineers, researchers, educators and makers.">
+  <meta property="og:title" content="RF-SURF — Software Defined Radio Hardware">
+  <meta property="og:description" content="Open, affordable SDR transceivers from 70 MHz to 6 GHz.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0f1a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="/" class="logo" aria-label="RF-SURF home">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <path d="M2 20 Q6 8 10 20 T18 20 T26 20 T30 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="30" cy="16" r="1.8" fill="currentColor"/>
+        </svg>
+        <span>RF<span class="accent">-</span>SURF</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#specs">Specs</a>
+        <a href="#software">Software</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="waterfall" aria-hidden="true"></canvas>
+      <div class="hero-fade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Software Defined Radio Hardware</p>
+        <h1>Ride the whole<br><span class="grad">spectrum.</span></h1>
+        <p class="lead">RF-SURF builds compact, open SDR transceivers for engineers, researchers, classrooms and makers. Full-duplex, wideband, and ready for the tools you already use.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn">Explore hardware</a>
+          <a href="#contact" class="btn btn-ghost">Talk to engineering</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>70 MHz – 6 GHz</strong><span>tuning range</span></li>
+          <li><strong>up to 56 MHz</strong><span>instantaneous BW</span></li>
+          <li><strong>2×2 MIMO</strong><span>full duplex</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section">
+      <div class="container">
+        <p class="eyebrow">Hardware</p>
+        <h2>Pick your board</h2>
+        <p class="section-lead">From the first lab exercise to field deployments — one software stack across the whole lineup.</p>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-badge">Entry</div>
+            <div class="card-art art-ripple" aria-hidden="true"></div>
+            <h3>RF-SURF Ripple</h3>
+            <p>Pocket-sized 1×1 transceiver over USB. The fastest way to learn SDR, demo radio concepts in class, or prototype a link on your desk.</p>
+            <ul class="ticks">
+              <li>325 MHz – 3.8 GHz</li>
+              <li>20 MHz bandwidth, 12-bit</li>
+              <li>USB 2.0, bus-powered</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">from $199</span>
+              <a href="#contact" class="link">Request quote →</a>
+            </div>
+          </article>
+
+          <article class="card card-featured reveal">
+            <div class="card-badge">Most popular</div>
+            <div class="card-art art-wave" aria-hidden="true"></div>
+            <h3>RF-SURF Wave</h3>
+            <p>Our flagship 2×2 MIMO transceiver with an onboard FPGA + ARM SoC. Run standalone or stream to a host — ideal for research and protocol development.</p>
+            <ul class="ticks">
+              <li>70 MHz – 6 GHz</li>
+              <li>56 MHz bandwidth, 2×2 MIMO</li>
+              <li>USB-C, Gigabit Ethernet</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">from $449</span>
+              <a href="#contact" class="link">Request quote →</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-badge">Pro</div>
+            <div class="card-art art-tide" aria-hidden="true"></div>
+            <h3>RF-SURF Tide</h3>
+            <p>Rugged enclosure, GPS-disciplined clock and phase-coherent channels for direction finding, test benches and long-running deployments.</p>
+            <ul class="ticks">
+              <li>70 MHz – 6 GHz, 4 RX / 4 TX</li>
+              <li>GPSDO, 10 MHz / PPS I/O</li>
+              <li>10 GbE SFP+, PoE option</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">contact sales</span>
+              <a href="#contact" class="link">Request quote →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Why RF-SURF</p>
+        <h2>Designed by RF engineers, for RF engineers</h2>
+        <div class="features">
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M4 12h3l2-6 4 12 2-6h5" /></svg>
+            </div>
+            <h4>Clean RF front end</h4>
+            <p>Careful layout, shielding and filtering for low spurs and a quiet noise floor out of the box.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+            </div>
+            <h4>Open FPGA design</h4>
+            <p>HDL reference designs and build scripts published so you can put your own DSP in the fabric.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            </div>
+            <h4>Works with your stack</h4>
+            <p>Drivers for GNU Radio, SoapySDR, MATLAB and Python. Familiar APIs, no vendor lock-in.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+            </div>
+            <h4>Made to last</h4>
+            <p>Industrial-temp components, long-term availability and firmware updates for years, not months.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+            </div>
+            <h4>Classroom ready</h4>
+            <p>Lab courseware, bulk education pricing and step-by-step guides for teaching wireless communications.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h4>Real engineering support</h4>
+            <p>Talk directly to the people who designed the board — not a ticket queue.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECS -->
+    <section id="specs" class="section">
+      <div class="container">
+        <p class="eyebrow">Compare</p>
+        <h2>Specifications</h2>
+        <div class="table-wrap reveal">
+          <table class="specs">
+            <thead>
+              <tr><th></th><th>Ripple</th><th class="hl">Wave</th><th>Tide</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Frequency range</td><td>325 MHz – 3.8 GHz</td><td class="hl">70 MHz – 6 GHz</td><td>70 MHz – 6 GHz</td></tr>
+              <tr><td>Instantaneous bandwidth</td><td>20 MHz</td><td class="hl">56 MHz</td><td>56 MHz per pair</td></tr>
+              <tr><td>Channels</td><td>1 RX / 1 TX</td><td class="hl">2 RX / 2 TX</td><td>4 RX / 4 TX, phase-coherent</td></tr>
+              <tr><td>ADC / DAC resolution</td><td>12-bit</td><td class="hl">12-bit</td><td>12-bit</td></tr>
+              <tr><td>Max TX power</td><td>+5 dBm</td><td class="hl">+7 dBm</td><td>+10 dBm</td></tr>
+              <tr><td>Processing</td><td>Host-based</td><td class="hl">FPGA + dual-core ARM</td><td>FPGA + quad-core ARM</td></tr>
+              <tr><td>Host interface</td><td>USB 2.0</td><td class="hl">USB-C 3.0, 1 GbE</td><td>10 GbE SFP+, USB-C</td></tr>
+              <tr><td>Clocking</td><td>TCXO ±2 ppm</td><td class="hl">TCXO ±0.5 ppm, ext. ref</td><td>GPSDO, 10 MHz / PPS</td></tr>
+              <tr><td>Power</td><td>USB bus</td><td class="hl">USB-C PD / 5 V DC</td><td>12 V DC / PoE+</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Specifications are preliminary and may change. Full datasheets available on request.</p>
+      </div>
+    </section>
+
+    <!-- SOFTWARE -->
+    <section id="software" class="section section-alt">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Software</p>
+          <h2>Plug in. Tune in.</h2>
+          <p class="section-lead">Every RF-SURF board ships with open-source drivers and works with the ecosystem you already know. Receive your first signal in a few lines of Python.</p>
+          <ul class="chips">
+            <li>GNU Radio</li><li>SoapySDR</li><li>Python</li><li>MATLAB</li><li>SDR++</li><li>GQRX</li><li>C / C++ API</li><li>Linux · Windows · macOS</li>
+          </ul>
+        </div>
+        <pre class="code reveal" aria-label="Python example"><code><span class="c"># pip install rfsurf</span>
+<span class="k">import</span> rfsurf
+
+sdr = rfsurf.<span class="f">open</span>(<span class="s">"wave"</span>)
+sdr.rx_freq     = <span class="n">433.92e6</span>
+sdr.sample_rate = <span class="n">2.4e6</span>
+sdr.rx_gain     = <span class="n">30</span>
+
+samples = sdr.<span class="f">rx</span>(<span class="n">65536</span>)
+<span class="k">print</span>(<span class="s">f"Captured </span>{<span class="f">len</span>(samples)}<span class="s"> IQ samples"</span>)</code></pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Small team. Big bandwidth.</h2>
+          <p>RF-SURF is an independent hardware company focused on one thing: making capable software defined radios accessible. We design, validate and support every board in-house.</p>
+          <p>Our hardware is used in university labs, wireless startups, spectrum monitoring projects and by radio enthusiasts around the world.</p>
+        </div>
+        <ul class="about-grid">
+          <li class="reveal"><strong>Open</strong><span>Schematics, HDL and drivers published</span></li>
+          <li class="reveal"><strong>Tested</strong><span>Every unit RF-calibrated before shipping</span></li>
+          <li class="reveal"><strong>Global</strong><span>Worldwide shipping and distributors</span></li>
+          <li class="reveal"><strong>Supported</strong><span>Docs, forum and direct engineering help</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-cta">
+      <div class="container narrow center">
+        <h2>Let's talk radio.</h2>
+        <p class="section-lead">Quotes, education pricing, custom designs or OEM integration — send us a message and an engineer will get back to you.</p>
+        <form class="contact" id="contact-form">
+          <div class="row">
+            <label>Name<input name="name" required autocomplete="name"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          </div>
+          <label>Interested in
+            <select name="topic">
+              <option>RF-SURF Ripple</option>
+              <option selected>RF-SURF Wave</option>
+              <option>RF-SURF Tide</option>
+              <option>Education / bulk pricing</option>
+              <option>Custom / OEM design</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-note">Or email us directly at <a id="mail-link" href="mailto:hello@rf-surf.com">hello@rf-surf.com</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="logo">
+        <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+          <path d="M2 20 Q6 8 10 20 T18 20 T26 20 T30 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <span>RF<span class="accent">-</span>SURF</span>
+      </a>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#specs">Specs</a>
+        <a href="#software">Software</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p>© <span id="year">2026</span> RF-SURF. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js" defer></script>
+</body>
+</html>
