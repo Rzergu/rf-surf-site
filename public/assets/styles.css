@@ -135,7 +135,6 @@ p { margin: 0 0 1em; }
 .ticks li { padding-left: 1.5rem; position: relative; margin-bottom: .35rem; }
 .ticks li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
 .card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; border-top: 1px solid var(--line); }
-.price { font-weight: 700; }
 
 /* Features */
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; margin-top: 3rem; }
